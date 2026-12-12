@@ -1,0 +1,7 @@
+{
+  "opponents": [
+    { "id": "ridgewatch", "name": "Ridgewatch Hamlet", "defense": 85, "theme": "pine" },
+    { "id": "sunfield", "name": "Sunfield Crossing", "defense": 125, "theme": "meadow" },
+    { "id": "stonebrook", "name": "Stonebrook Hold", "defense": 165, "theme": "highland" }
+  ]
+}
