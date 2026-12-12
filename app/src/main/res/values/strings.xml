@@ -1,7 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Mythvale Outpost</string>
-    <!-- Integrator configuration only: leave empty until Jaib supplies verified values. -->
-    <string name="jaib_package"></string>
-    <!-- Example format supplied by the provider, e.g. their documented HTTPS/deep link with {player_id}. -->
-    <string name="jaib_uri_template"></string>
+    <string name="app_name">Clash Offline Game</string>
+    <string name="gold">الذهب</string>
+    <string name="elixir">الإكسير</string>
+    <string name="gems">الجواهر</string>
+    <string name="shards">الشدات</string>
+    <string name="copy_id">نسخ الـ ID</string>
+    <string name="shop">المتجر</string>
 </resources>

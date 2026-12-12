@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="grass_green">#8BC34A</color>
+    <color name="gold">#FFD700</color>
+    <color name="elixir_purple">#E040FB</color>
+    <color name="gems_blue">#00BCD4</color>
+    <color name="shards_orange">#FF5722</color>
+</resources>
